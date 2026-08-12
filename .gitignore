@@ -1,0 +1,23 @@
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Datos locales o generados
+*.csv
+*.xlsx
+*.zip
+data/raw/
+data/processed/
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
